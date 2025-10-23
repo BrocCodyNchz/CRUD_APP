@@ -6,13 +6,16 @@
     <title><%= agencies.name %></title>
   </head>
   <body>
-    <h1><%= agencies.name %></h1>
+    <h1>Details on the <%= agencies.name %>!</h1>
+      <p><strong>Year Founded: </strong> <%=agencies.yearFounded%></p>
+      <p><strong>Authorizing President: </strong> <%=agencies.president%></p>
        <form action="/agencies/<%=agencies._id%>?_method=DELETE" method="POST">
         <button type="button" onclick="window.location.href='/agencies/<%= agencies._id %>/edit'">
-          Edit <%= agencies.name %>
+          Edit Entry
         </button>
-        <button type="submit">Delete <%=agencies.name%></button>
-        <button type="button" onclick="window.location.href='/agencies'">View all agencies</button>
+        <button type="submit">Delete Entry</button>
+        <button type="button" onclick="window.location.href='/agencies'">View All</button>
+        <button type="button" onclick="window.location.href='/'">Let's Go Home</button>
        </form>
   </body>
 </html>

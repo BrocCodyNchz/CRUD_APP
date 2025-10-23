@@ -10,16 +10,17 @@
   <form action="/agencies" method="POST">
     
     <label for="name">Office:</label>
-    <input name="name" type="text"/>
+    <input name="name" type="text"/> <br><br>
 
-    <label for="yearFounded"> Year Founded:</label>
-    <input name="yearFounded" type="number" min="1776" max="2025"/>
+    <label for="yearFounded"> Year Founded:</label> 
+    <input name="yearFounded" type="number" min="1776" max="2025"/> <br><br>
 
     <label for="president">Authorizing President:</label>
-    <input name="president" type="text"/>
-    
-    <button type="submit">Add Your Agency</button>
+    <input name="president" type="text"/> <br><br>
+
+    <button type="submit">Add a new entry</button> <br><br>
   </form>
-  <button type="button" onclick="window.location.href='/agencies'">View all agencies</button>
+  <button type="button" onclick="window.location.href='/agencies'">View All</button> <br><br>
+  <button type="button" onclick="window.location.href='/'">Let's Go Home</button>
 </body>
 </html>

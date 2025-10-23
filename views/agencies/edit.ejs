@@ -9,7 +9,10 @@
   <h1>Edit <%=agencies.name%></h1>
 <form action="/agencies/<%=agencies._id%>?_method=PUT" method="POST">
     <label for="name">Name:</label>
-    <input type="text" name="name" value="<%=agencies.name%>" />
+    <input type="text" 
+        name="name"
+        value="<%=agencies.name%>" 
+    />
 
     <label for="yearFounded"> Year Founded:</label>
     <input 
@@ -18,16 +21,18 @@
         value="<%=agencies.yearFounded%>"
         min="1776"
         max="2025"
-        />
+    />
 
     <label for="president">Authorizing President:</label>
     <input 
         type="text"
         name="president"
-        value="<%=agencies.president%>"/>
+        value="<%=agencies.president%>"
+    /> <br><br>
 
-    <button type="submit">Update Agency</button>
+    <button type="submit">Update Agency</button><br><br>
 </form>
-    <button type="button" onclick="window.location.href='/agencies'">View all agencies</button>
+    <button type="button" onclick="window.location.href='/agencies'">View All</button> <br><br>
+    <button type="button" onclick="window.location.href='/'">Let's Go Home</button>
 </body>
 </html>
