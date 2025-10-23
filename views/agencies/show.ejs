@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= agencies.name %></title>
+  </head>
+  <body>
+    <h1><%= agencies.name %></h1>
+       <form action="/agencies/<%=agencies._id%>?_method=DELETE" method="POST">
+        <button type="button" onclick="window.location.href='/agencies/<%= agencies._id %>/edit'">
+          Edit <%= agencies.name %>
+        </button>
+        <button type="submit">Delete <%=agencies.name%></button>
+        <button type="button" onclick="window.location.href='/agencies'">View all agencies</button>
+       </form>
+  </body>
+</html>

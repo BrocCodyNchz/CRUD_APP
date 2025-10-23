@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Agencies</title>
+</head>
+<body>
+  <h1>All Agencies</h1>
+  <a href="/agencies/new">Add New Agency</a>
+<ul>
+<% agencies.forEach(agencies => { %>
+    <li>
+      <a href="/agencies/<%=agencies._id%>"> 
+      <%= agencies.name %>
+      </a>     
+    </li>
+  <% }); %>
+</ul>
+</body>
+</html>
