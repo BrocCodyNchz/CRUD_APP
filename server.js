@@ -12,10 +12,8 @@ mongoose.connection.on(`connected`, () => {
     console.log(`Connected to MondoDB`)
 });
 
-
 app.use(express.urlencoded({ extended: false }));
 app.use(methodOverride("_method"));
-
 
 const Agency = require(`./models/agency.js`);
 
@@ -37,7 +35,7 @@ app.get(`/agencies`, async (req, res) => {
     const allAgencies = await Agency.find({});
     res.render(`agencies/index.ejs`, {
         agencies: allAgencies
-    })
+    });
 });
 
 app.get(`/agencies/new`, (req, res) => {
@@ -61,9 +59,6 @@ app.delete(`/agencies/:agenciesId`, async (req, res) => {
     await Agency.findByIdAndDelete(req.params.agenciesId);
     res.redirect(`/agencies`);
 });
-
-
-
 
 app.listen(3000, () => {
   console.log('Listening on port 3000');
